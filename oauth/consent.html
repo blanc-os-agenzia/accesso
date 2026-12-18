@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="it" class="chiuso">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://ytlarzwtlaicpmuiigil.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Accesso all'archivio (prova)</title>
+<link rel="stylesheet" href="consent.css">
+</head>
+<body>
+<noscript><p class="scatola">Per entrare serve JavaScript acceso nel browser.</p></noscript>
+<main class="scatola" id="pagina">
+<h1>Archivio BLANC OS <span class="prova">prova</span></h1>
+
+<section id="vista-attesa"><p>Un attimo…</p></section>
+
+<section id="vista-niente" hidden>
+<p>Questa pagina si apre da sola quando colleghi l'archivio da Claude.</p>
+<p>Aperta così, da sola, non fa niente. Puoi chiuderla.</p>
+</section>
+
+<section id="vista-accesso" hidden>
+<p><strong>Claude</strong> chiede di entrare nell'archivio. Prima dimmi chi sei.</p>
+<form id="modulo-link" autocomplete="on">
+<label for="email">La tua email</label>
+<input id="email" name="email" type="email" autocomplete="username" inputmode="email" required maxlength="254">
+<button type="submit" id="tasto-link">Mandami il link per entrare</button>
+</form>
+<details id="con-password">
+<summary>Ho una password</summary>
+<form id="modulo-password" autocomplete="on">
+<label for="password">Password</label>
+<input id="password" name="password" type="password" autocomplete="current-password" required maxlength="200">
+<button type="submit" id="tasto-password">Entra</button>
+</form>
+</details>
+</section>
+
+<section id="vista-posta" hidden>
+<p>Se questa email è nell'elenco, ti è arrivato un messaggio.</p>
+<p>Apri il link che c'è dentro <strong>da questo stesso browser</strong>. Vale pochi minuti e una volta sola.</p>
+</section>
+
+<section id="vista-consenso" hidden>
+<p>Sei entrato come <strong id="chi"></strong>.</p>
+<p id="gia-detto" hidden>Avevi già detto sì in passato: te lo richiedo lo stesso. Se premi No, oggi non collego niente; per togliere il permesso del tutto, dillo a chi gestisce l'archivio.</p>
+<p><strong>Claude</strong> chiede il permesso di usare l'archivio a nome tuo.</p>
+<p>Potrà:</p>
+<ul>
+<li>cercare un cliente</li>
+<li>leggere la scheda e il diario dei clienti che puoi vedere tu</li>
+<li>aggiungere una voce di PROVA</li>
+</ul>
+<p>Non potrà modificare né cancellare niente.</p>
+<p class="avviso">Dì di sì <strong>solo</strong> se hai appena chiesto tu, da Claude, di collegare l'archivio. Se questa pagina ti è arrivata da un link o da un messaggio, premi No.</p>
+<div class="tasti">
+<button type="button" id="tasto-si">Sì, collega Claude</button>
+<button type="button" id="tasto-no" class="secondario">No</button>
+</div>
+</section>
+
+<section id="vista-fine" hidden><p>Fatto. Ti riporto su Claude…</p></section>
+
+<p id="messaggio" role="alert" hidden></p>
+</main>
+<script src="consent.js"></script>
+</body>
+</html>

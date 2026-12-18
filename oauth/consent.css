@@ -1,0 +1,23 @@
+:root { color-scheme: light dark; --fondo: #f6f5f2; --carta: #ffffff; --testo: #1c1b19; --tenue: #5f5c55; --bordo: #d9d6cf; --forte: #1c1b19; --su-forte: #ffffff; --allarme: #9a2b1f; }
+@media (prefers-color-scheme: dark) { :root { --fondo: #171614; --carta: #22211e; --testo: #f1efe9; --tenue: #a9a59b; --bordo: #3a3833; --forte: #f1efe9; --su-forte: #171614; --allarme: #ff9a8a; } }
+* { box-sizing: border-box; }
+html { font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; background: var(--fondo); color: var(--testo); }
+body { margin: 0; padding: 24px 16px; }
+html.chiuso main { display: none; }
+[hidden] { display: none !important; }
+.scatola { max-width: 440px; margin: 6vh auto 0; background: var(--carta); border: 1px solid var(--bordo); border-radius: 14px; padding: 24px; }
+h1 { font-size: 1.25rem; margin: 0 0 16px; }
+.prova { font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; border: 1px solid var(--bordo); border-radius: 999px; padding: 2px 8px; color: var(--tenue); vertical-align: middle; }
+p { margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 20px; }
+label { display: block; font-size: .9rem; color: var(--tenue); margin: 12px 0 4px; }
+input { width: 100%; font: inherit; padding: 11px 12px; border: 1px solid var(--bordo); border-radius: 10px; background: var(--fondo); color: var(--testo); }
+button { width: 100%; font: inherit; font-weight: 600; margin-top: 14px; padding: 12px 14px; min-height: 46px; border-radius: 10px; border: 1px solid var(--forte); background: var(--forte); color: var(--su-forte); cursor: pointer; }
+button.secondario { background: transparent; color: var(--testo); border-color: var(--bordo); }
+button:disabled { opacity: .5; cursor: default; }
+input:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #4a7dff; outline-offset: 2px; }
+details { margin-top: 18px; color: var(--tenue); }
+summary { cursor: pointer; font-size: .9rem; }
+.avviso { font-size: .9rem; border-left: 3px solid var(--allarme); padding-left: 10px; }
+#messaggio { margin-top: 16px; color: var(--allarme); font-weight: 600; }
+#chi { overflow-wrap: anywhere; }
